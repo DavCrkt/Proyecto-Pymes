@@ -1,0 +1,11 @@
+<h1>Clientes</h1>
+
+<ul>
+    {% for cliente in clientes %}
+        <li>
+            {{ cliente.nombre }} - {{ cliente.email }} - {{ cliente.telefono }}
+        </li>
+    {% empty %}
+        <li>No hay clientes aún.</li>
+    {% endfor %}
+</ul>
